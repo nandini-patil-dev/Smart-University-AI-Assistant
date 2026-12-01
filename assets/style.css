@@ -1,0 +1,733 @@
+
+/* =========================================================
+   SMART UNIVERSITY AI ASSISTANT
+   PREMIUM UNIVERSITY PORTAL THEME
+   ========================================================= */
+
+/* =========================================================
+   1. DESIGN SYSTEM
+   ========================================================= */
+
+:root {
+    --navy: #142D4E;
+    --navy-light: #203F65;
+    --royal: #315D91;
+    --gold: #C49A50;
+    --gold-light: #E9D6AF;
+
+    --ivory: #F7F5EF;
+    --white: #FFFFFF;
+    --background: #F4F6FA;
+
+    --text: #24344D;
+    --muted: #748197;
+    --border: #E3E8EF;
+
+    --success: #258568;
+
+    --shadow: 0 8px 25px rgba(20, 45, 78, 0.07);
+}
+
+
+/* =========================================================
+   2. GLOBAL PAGE
+   ========================================================= */
+
+.stApp {
+    background: var(--background) !important;
+    color: var(--text) !important;
+    font-family: "Segoe UI", "Inter", sans-serif;
+}
+
+.main .block-container {
+    max-width: 1320px;
+    padding: 2.2rem 2.5rem 2rem;
+}
+
+[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+
+/* =========================================================
+   3. SIDEBAR
+   ========================================================= */
+
+[data-testid="stSidebar"] {
+    background: var(--navy) !important;
+    border-right: 3px solid var(--gold);
+}
+
+[data-testid="stSidebar"] > div {
+    background: transparent !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #F5F7FC;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #FFFFFF !important;
+    font-weight: 700;
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label {
+    color: #CFD8E6 !important;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: rgba(255,255,255,0.17);
+    margin: 22px 0;
+}
+
+
+/* =========================================================
+   4. UNIVERSITY HERO HEADER
+   ========================================================= */
+
+.hero-card {
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(212,173,100,0.18),
+            transparent 28%
+        ),
+        linear-gradient(
+            115deg,
+            #142D4E 0%,
+            #203F65 58%,
+            #315D91 100%
+        );
+
+    border-radius: 20px;
+    padding: 38px 42px;
+    margin-bottom: 28px;
+
+    border: 1px solid rgba(255,255,255,0.13);
+    box-shadow: 0 14px 35px rgba(20,45,78,0.15);
+}
+
+.hero-card::before {
+    content: "";
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    right: -65px;
+    top: -105px;
+
+    border: 1px solid rgba(233,214,175,0.35);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 22px rgba(233,214,175,0.04),
+        0 0 0 44px rgba(233,214,175,0.04);
+}
+
+.hero-card::after {
+    content: "ACADEMIC KNOWLEDGE • DIGITAL LIBRARY";
+    display: block;
+
+    color: #E9D6AF;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-top: 24px;
+}
+
+.hero-card h1 {
+    color: #FFFFFF !important;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(26px, 3vw, 38px);
+    line-height: 1.25;
+    font-weight: 700;
+
+    position: relative;
+    z-index: 1;
+}
+
+.hero-card p {
+    color: #DCE6F2 !important;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 760px;
+
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================================================
+   5. SECTION HEADINGS
+   ========================================================= */
+
+.section-heading {
+    color: var(--navy) !important;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+    font-weight: 700;
+
+    margin-top: 28px;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+
+    border-bottom: 2px solid var(--gold-light);
+}
+
+h1, h2, h3 {
+    color: var(--navy) !important;
+}
+
+
+/* =========================================================
+   6. DASHBOARD INFORMATION CARDS
+   ========================================================= */
+
+.info-card {
+    position: relative;
+
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--gold);
+
+    border-radius: 13px;
+    padding: 23px;
+    min-height: 142px;
+
+    box-shadow: var(--shadow);
+    transition: all 0.25s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 13px 28px rgba(20,45,78,0.11);
+    border-top-color: var(--royal);
+}
+
+.info-card h3 {
+    color: var(--navy) !important;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    color: var(--muted) !important;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   7. GENERAL BUTTONS
+   ========================================================= */
+
+.stButton > button {
+    background: var(--navy) !important;
+    color: #FFFFFF !important;
+
+    border: 1px solid var(--navy) !important;
+    border-radius: 9px !important;
+
+    padding: 11px 17px;
+    font-weight: 600;
+
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: var(--royal) !important;
+    border-color: var(--gold) !important;
+    color: #FFFFFF !important;
+
+    transform: translateY(-1px);
+}
+
+
+
+/* =========================================================
+   8. DOCUMENT LIBRARY - CLEAR PDF UPLOADER
+   ========================================================= */
+
+/* Main uploader container */
+[data-testid="stSidebar"] [data-testid="stFileUploader"] {
+    background: #FFFFFF !important;
+    border: 1px solid #D8DFE9 !important;
+    border-radius: 14px !important;
+    padding: 12px !important;
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+/* Upload dropzone - normal, hover and focus */
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"],
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"]:hover,
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"]:focus-within {
+    background: #F8FAFD !important;
+    border: 2px dashed #C49A50 !important;
+    border-radius: 11px !important;
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+/* Upload instructions */
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzoneInstructions"],
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzoneInstructions"] * {
+    color: #142D4E !important;
+    -webkit-text-fill-color: #142D4E !important;
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+/* Browse files button */
+[data-testid="stSidebar"] [data-testid="stFileUploader"] button {
+    background: #142D4E !important;
+    border: 1px solid #142D4E !important;
+    border-radius: 8px !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stFileUploader"] button,
+[data-testid="stSidebar"] [data-testid="stFileUploader"] button * {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stFileUploader"] button:hover {
+    background: #315D91 !important;
+    border-color: #C49A50 !important;
+}
+
+/* PDF file name and uploaded file details */
+[data-testid="stSidebar"] [data-testid="stFileUploaderFile"],
+[data-testid="stSidebar"] [data-testid="stFileUploaderFile"] * {
+    color: #142D4E !important;
+    -webkit-text-fill-color: #142D4E !important;
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+/* File size information */
+[data-testid="stSidebar"] [data-testid="stFileUploader"] small {
+    color: #52647D !important;
+    -webkit-text-fill-color: #52647D !important;
+    opacity: 1 !important;
+}
+
+/* File uploader icons */
+[data-testid="stSidebar"] [data-testid="stFileUploader"] svg {
+    opacity: 1 !important;
+}
+
+/* =========================================================
+   9. PROCESS DOCUMENTS BUTTON
+   ========================================================= */
+
+[data-testid="stSidebar"] .stButton > button {
+    background: #C49A50 !important;
+    color: #142D4E !important;
+    -webkit-text-fill-color: #142D4E !important;
+    border: 1px solid #C49A50 !important;
+    border-radius: 10px !important;
+    font-weight: 700 !important;
+    min-height: 44px;
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+[data-testid="stSidebar"] .stButton > button:hover {
+    background: #E9D6AF !important;
+    color: #142D4E !important;
+    -webkit-text-fill-color: #142D4E !important;
+}
+
+/* =========================================================
+   9A. SUCCESS AND INFORMATION ALERTS
+   ========================================================= */
+
+/* Success message */
+[data-testid="stSidebar"] [data-testid="stAlert"] {
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stAlert"] p,
+[data-testid="stSidebar"] [data-testid="stAlert"] span {
+    opacity: 1 !important;
+    -webkit-text-fill-color: currentColor;
+}
+
+/* Success alert background */
+[data-testid="stSidebar"] [data-testid="stAlert"] {
+    background: #E6F4EC !important;
+    border: 1px solid #A9D4BA !important;
+    border-radius: 12px !important;
+}
+
+/* Alert text */
+[data-testid="stSidebar"] [data-testid="stAlert"] * {
+    color: #176044 !important;
+    -webkit-text-fill-color: #176044 !important;
+}
+
+/* =========================================================
+   9B. PROGRESS BAR
+   ========================================================= */
+
+[data-testid="stSidebar"] .stProgress {
+    background: transparent !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stSidebar"] .stProgress > div > div > div {
+    background: #C49A50 !important;
+}
+
+
+/* =========================================================
+   10. CHAT INTERFACE
+   ========================================================= */
+
+[data-testid="stChatMessage"] {
+    background: #FFFFFF !important;
+
+    border: 1px solid var(--border) !important;
+    border-radius: 13px !important;
+
+    padding: 17px 19px;
+    margin-bottom: 15px;
+
+    box-shadow: 0 4px 15px rgba(20,45,78,0.04);
+}
+
+[data-testid="stChatMessage"] p {
+    color: var(--text) !important;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   11. CHAT INPUT
+   ========================================================= */
+
+[data-testid="stChatInput"] {
+    background: #FFFFFF !important;
+
+    border: 1px solid #D5DFEA !important;
+    border-radius: 13px !important;
+
+    box-shadow: 0 5px 20px rgba(20,45,78,0.06);
+}
+
+[data-testid="stChatInput"]:focus-within {
+    border-color: var(--royal) !important;
+
+    box-shadow: 0 0 0 3px rgba(49,93,145,0.10);
+}
+
+[data-testid="stChatInput"] textarea {
+    color: var(--text) !important;
+    background: #FFFFFF !important;
+}
+
+
+/* =========================================================
+   12. SOURCE DOCUMENT EXPANDER
+   ========================================================= */
+
+[data-testid="stExpander"] {
+    background: #FFFFFF !important;
+
+    border: 1px solid var(--border) !important;
+    border-left: 3px solid var(--gold) !important;
+
+    border-radius: 10px !important;
+}
+
+[data-testid="stExpander"] summary {
+    color: var(--navy) !important;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   13. STATUS MESSAGES AND PROGRESS
+   ========================================================= */
+
+[data-testid="stAlert"] {
+    border-radius: 11px;
+}
+
+.stProgress > div > div > div {
+    background: var(--gold) !important;
+}
+
+
+/* =========================================================
+   14. GENERAL TEXT
+   ========================================================= */
+
+.stMarkdown p {
+    color: var(--text);
+}
+
+.stCaption {
+    color: var(--muted) !important;
+}
+
+
+/* =========================================================
+   15. FOOTER
+   ========================================================= */
+
+.footer {
+    text-align: center;
+
+    color: #8491A4;
+    font-size: 12px;
+
+    padding: 30px 0 12px;
+    margin-top: 40px;
+
+    border-top: 1px solid var(--border);
+}
+
+
+/* =========================================================
+   16. SCROLLBAR
+   ========================================================= */
+
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: #F0F2F6;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #B8C4D5;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--royal);
+}
+
+
+
+/* =========================================================
+   17. RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .main .block-container {
+        padding: 1rem;
+    }
+
+    .hero-card {
+        padding: 25px 22px;
+    }
+
+    .hero-card h1 {
+        font-size: 27px;
+    }
+
+    .info-card {
+        margin-bottom: 12px;
+    }
+
+
+/* =====================================================
+   FIX 1: UPLOADED PDF FILE NAME AND FILE SIZE
+===================================================== */
+
+/* Uploaded file area */
+[data-testid="stSidebar"] [data-testid="stFileUploader"] [data-testid="stFileUploaderFile"],
+[data-testid="stSidebar"] [data-testid="stFileUploader"] [data-testid="stFileUploaderFile"] * {
+    color: #142D4E !important;
+    -webkit-text-fill-color: #142D4E !important;
+    opacity: 1 !important;
+}
+
+/* All text inside the uploader */
+[data-testid="stSidebar"] [data-testid="stFileUploader"] {
+    color: #142D4E !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stFileUploader"] p,
+[data-testid="stSidebar"] [data-testid="stFileUploader"] span,
+[data-testid="stSidebar"] [data-testid="stFileUploader"] small,
+[data-testid="stSidebar"] [data-testid="stFileUploader"] div {
+    color: #142D4E !important;
+    -webkit-text-fill-color: #142D4E !important;
+    opacity: 1 !important;
+}
+
+/* Preserve white text on Browse button */
+[data-testid="stSidebar"] [data-testid="stFileUploader"] button,
+[data-testid="stSidebar"] [data-testid="stFileUploader"] button * {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+
+/* =====================================================
+   FIX 2: PROCESS DOCUMENTS BUTTON
+===================================================== */
+
+[data-testid="stSidebar"] .stButton > button,
+[data-testid="stSidebar"] .stButton > button * {
+    background-color: #C49A50 !important;
+    color: #142D4E !important;
+    -webkit-text-fill-color: #142D4E !important;
+    font-weight: 700 !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stSidebar"] .stButton > button:hover,
+[data-testid="stSidebar"] .stButton > button:hover * {
+    background-color: #E9D6AF !important;
+    color: #142D4E !important;
+    -webkit-text-fill-color: #142D4E !important;
+}
+
+
+/* =====================================================
+   FIX 3: SUCCESS AND INFORMATION MESSAGES
+===================================================== */
+
+/* Success alert */
+[data-testid="stSidebar"] [data-testid="stAlert"][kind="success"],
+[data-testid="stSidebar"] [data-testid="stAlert"][kind="success"] * {
+    color: #176044 !important;
+    -webkit-text-fill-color: #176044 !important;
+    opacity: 1 !important;
+}
+
+/* Information alert */
+[data-testid="stSidebar"] [data-testid="stAlert"][kind="info"],
+[data-testid="stSidebar"] [data-testid="stAlert"][kind="info"] * {
+    color: #183C70 !important;
+    -webkit-text-fill-color: #183C70 !important;
+    opacity: 1 !important;
+}
+
+/* Alert backgrounds */
+[data-testid="stSidebar"] [data-testid="stAlert"][kind="success"] {
+    background: #E6F4EC !important;
+    border: 1px solid #A9D4BA !important;
+    border-radius: 12px !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stAlert"][kind="info"] {
+    background: #EAF1FC !important;
+    border: 1px solid #C5D5EF !important;
+    border-radius: 12px !important;
+}
+
+
+/* =====================================================
+   FIX 4: PROGRESS BAR
+===================================================== */
+
+[data-testid="stSidebar"] .stProgress {
+    background: transparent !important;
+}
+
+[data-testid="stSidebar"] .stProgress > div > div > div {
+    background: #C49A50 !important;
+}
+
+
+/* =====================================================
+   FIX 5: UPLOADER HOVER
+===================================================== */
+
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"]:hover {
+    background: #F8FAFD !important;
+    border-color: #C49A50 !important;
+}
+
+
+/* =====================================================
+   FINAL FIX — PDF UPLOADER TEXT VISIBILITY
+   ===================================================== */
+
+/* Keep the complete uploader bright and readable */
+[data-testid="stSidebar"] [data-testid="stFileUploader"],
+[data-testid="stSidebar"] [data-testid="stFileUploader"] > div {
+    background-color: #FFFFFF !important;
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+/* Upload label */
+[data-testid="stSidebar"] [data-testid="stFileUploader"] label,
+[data-testid="stSidebar"] [data-testid="stFileUploader"] label p {
+    color: #142D4E !important;
+    -webkit-text-fill-color: #142D4E !important;
+    opacity: 1 !important;
+    font-weight: 600 !important;
+}
+
+/* Uploaded PDF row — filename and file size */
+[data-testid="stSidebar"] [data-testid="stFileUploaderFile"],
+[data-testid="stSidebar"] [data-testid="stFileUploaderFile"] *,
+[data-testid="stSidebar"] [data-testid="stFileUploaderFileName"],
+[data-testid="stSidebar"] [data-testid="stFileUploaderFileName"] * {
+    color: #142D4E !important;
+    -webkit-text-fill-color: #142D4E !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    filter: none !important;
+}
+
+/* Also target text elements inside uploader */
+[data-testid="stSidebar"] [data-testid="stFileUploader"] p,
+[data-testid="stSidebar"] [data-testid="stFileUploader"] span,
+[data-testid="stSidebar"] [data-testid="stFileUploader"] small {
+    color: #142D4E !important;
+    -webkit-text-fill-color: #142D4E !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* PDF file row background */
+[data-testid="stSidebar"] [data-testid="stFileUploaderFile"] {
+    background: #F1F5FA !important;
+    border-radius: 9px !important;
+    opacity: 1 !important;
+}
+
+/* Remove-file button */
+[data-testid="stSidebar"] [data-testid="stFileUploader"] button {
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+/* Keep Browse button text white */
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] button,
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] button * {
+    background-color: #142D4E !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+/* Upload instructions */
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzoneInstructions"],
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzoneInstructions"] * {
+    color: #52647D !important;
+    -webkit-text-fill-color: #52647D !important;
+    opacity: 1 !important;
+}
+
+
+}

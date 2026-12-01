@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# ChromaDB
+vectorstore/
+
+# Secrets
+.env
+.env.*
+
+# Evaluation data
+ragas_dataset.json
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+data/documents/Nandini_Patil.pdf
